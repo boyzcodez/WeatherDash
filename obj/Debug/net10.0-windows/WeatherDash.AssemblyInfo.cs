@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WeatherDash")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cf8cb03271158b10454672a6d936efa2050f9c2b")]
 [assembly: System.Reflection.AssemblyProductAttribute("WeatherDash")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WeatherDash")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
